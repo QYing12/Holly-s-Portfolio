@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
+    <meta name="description" content="About Holly Zhu: product designer, visual designer, and graduate student at the University of Michigan.">
+    <title>About — Holly Zhu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&family=Open+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/about.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-name" href="index.html#home">Holly Zhu</a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="index.html#works">Works</a>
+        <a href="visuals.html">Visuals</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a class="resume-button" href="https://drive.google.com/file/d/1LzzMzMyFORoLdl6826nj_ZlSEzlahGxo/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume</a>
+      </nav>
+    </header>
+
+    <main class="about-page">
+      <section class="about-intro" aria-labelledby="intro-title">
+        <figure class="portrait">
+          <img src="assets/my-photo.png" alt="Holly standing beneath autumn leaves">
+        </figure>
+
+        <div class="intro-copy">
+          <h1 id="intro-title">Hi, I’m Holly <span lang="zh">起影</span></h1>
+          <p>I’m a master’s student at the University of Michigan School of Information, with a focus on UX design, user research, visual design, and agile development.</p>
+          <p>My professional path is shaped by the courses I’ve taken at UMSI and my internship experiences at Causally Inc., Mindo Chocolate Makers, and UMSI.</p>
+          <p>Alongside UX design, I have a strong passion for graphic design and sketching. I’m a teaching assistant for SI 520: Graphic Design and Visual Communication at UMSI.</p>
+        </div>
+      </section>
+
+      <section class="experience" aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience</h2>
+        <div class="experience__list">
+          <article class="experience__item">
+            <h3>Research Fellow</h3><p>UMich FEAST</p><time datetime="2026-01">Jan 2026 – Present</time>
+          </article>
+          <article class="experience__item">
+            <h3>Teaching Assistant for SI 520: Graphic Design and Visual Communication</h3><p>University of Michigan School of Information</p><time datetime="2026-02">Feb 2026 – Present</time>
+          </article>
+          <article class="experience__item">
+            <h3>UX &amp; Media Design Intern</h3><p>Causally Inc.</p><time datetime="2026-05">May 2026 – Jul 2026</time>
+          </article>
+          <article class="experience__item">
+            <h3>UX Design Intern</h3><p>Mindo Chocolate Makers</p><time datetime="2026-06">Jun 2026 – Aug 2026</time>
+          </article>
+          <article class="experience__item">
+            <h3>Research Assistant</h3><p>University of Michigan School of Information</p><time datetime="2024-05">May 2024 – Oct 2024</time>
+          </article>
+        </div>
+      </section>
+
+      <section class="albums" aria-labelledby="albums-title">
+        <h2 class="albums__heading" id="albums-title">Albums on Repeat</h2>
+        <div class="albums__layout">
+          <div class="orbit-stage" aria-label="Five favorite albums arranged around a vinyl record">
+            <div class="orbit-stage__ring" aria-hidden="true"></div>
+            <div class="album-orbit" style="--orbit-rotation: 0deg">
+              <button class="album-card" style="--angle: -90deg" type="button" data-album="young-forever" aria-label="The Most Beautiful Moment in Life: Young Forever by BTS" aria-pressed="true">
+                <img src="assets/albums/young-forever.png" alt="">
+              </button>
+              <button class="album-card" style="--angle: -18deg" type="button" data-album="dangerous-woman" aria-label="Dangerous Woman by Ariana Grande">
+                <img src="assets/albums/dangerous-woman.jpg" alt="">
+              </button>
+              <button class="album-card" style="--angle: 54deg" type="button" data-album="yours-truly" aria-label="Yours Truly by Ariana Grande">
+                <img src="assets/albums/yours-truly.png" alt="">
+              </button>
+              <button class="album-card" style="--angle: 126deg" type="button" data-album="love-yourself" aria-label="Love Yourself by BTS">
+                <img src="assets/albums/love-yourself.jpg" alt="">
+              </button>
+              <button class="album-card" style="--angle: 198deg" type="button" data-album="hounds-of-love" aria-label="Hounds of Love by Kate Bush">
+                <img src="assets/albums/hounds-of-love.png" alt="">
+              </button>
+            </div>
+            <img class="orbit-stage__vinyl" src="assets/albums/hollys-playlist-vinyl.png" alt="Holly’s Playlist vinyl record">
+          </div>
+
+          <article class="album-detail" aria-live="polite" aria-atomic="true">
+            <img class="album-detail__cover" src="assets/albums/young-forever.png" alt="">
+            <div class="album-detail__copy">
+              <h3 class="album-detail__title">The Most Beautiful Moment in Life: Young Forever</h3>
+              <p class="album-detail__artist">BTS</p>
+              <a class="album-detail__spotify" href="https://open.spotify.com/album/1k5bJ8l5oL5xxVBVHjil09" target="_blank" rel="noopener noreferrer">Listen on Spotify</a>
+              <p class="album-detail__description">Fusing alternative hip-hop, EDM, and emotional R&amp;B, BTS's The Most Beautiful Moment in Life: Young Forever captures the bittersweet, fragile essence of youth—where growing up is an uncertain, painful, yet fleetingly brilliant journey.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__identity">
+          <a class="site-footer__name" href="index.html#home">Holly Zhu</a>
+          <a class="site-footer__email" href="mailto:qyholly@umich.edu">qyholly@umich.edu</a>
+        </div>
+        <nav class="site-footer__links" aria-label="Footer navigation">
+          <a href="index.html#works">UX Design</a>
+          <a href="visuals.html">Visual Design</a>
+          <a href="mailto:qyholly@umich.edu">Contact</a>
+          <a href="https://linkedin.com/in/qiying-holly-zhu">LinkedIn</a>
+          <a href="https://drive.google.com/file/d/1LzzMzMyFORoLdl6826nj_ZlSEzlahGxo/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume</a>
+        </nav>
+      </div>
+    </footer>
+    <script src="js/about-albums.js" defer></script>
+  </body>
+</html>
